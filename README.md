@@ -37,7 +37,7 @@ Total: **10,082** lines of code across **54** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,691 · **Forks**: 74 · **Open issues**: 68 · **Contributors**: 13
+- **Stars**: 2,695 · **Forks**: 74 · **Open issues**: 68 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **10,082** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 7 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 8 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 8 | 1 | 1 | 0 |
-| 360d | 2025-12-19 | 3 | 5 | 10 | 4 | 15 | 10 |
-| last720d | 2024-12-24 | 13 | 32 | 10 | 24 | 28 | 79 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 7 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 8 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 8 | 1 | 1 | 0 |
+| 360d | 2025-12-20 | 3 | 5 | 10 | 4 | 15 | 10 |
+| last720d | 2024-12-25 | 13 | 32 | 10 | 24 | 28 | 79 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for astroterm lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:13:51Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:14:30Z._
