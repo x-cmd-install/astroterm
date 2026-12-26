@@ -1,50 +1,3 @@
-- repo: homebrew
-  srcname: astroterm
-  visiblename: astroterm
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: Planetarium for your terminal
-- repo: nix_stable_25_05
-  srcname: astroterm
-  visiblename: astroterm
-  version: 1.0.7
-  origversion: null
-  status: outdated
-  summary: Celestial viewer for the terminal, written in C
-  maintainers:
-    - daltonluce42@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: astroterm
-  visiblename: astroterm
-  version: 1.0.9
-  origversion: null
-  status: outdated
-  summary: Celestial viewer for the terminal, written in C
-  maintainers:
-    - daltonluce42@gmail.com
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: astroterm
-  binname: astroterm
-  visiblename: astroterm
-  version: 1.2.0
-  origversion: 1.2.0-1
-  status: newest
-  summary: A planetarium for your terminal
-  licenses:
-    - MIT
-- repo: homebrew
-  srcname: astroterm
-  visiblename: astroterm
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Planetarium for your terminal
 - repo: alpine_3_23
   subrepo: main
   srcname: astroterm
@@ -97,13 +50,39 @@
     - miyopan@e.email
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: astroterm
+  binname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: 1.2.0-r2
+  status: newest
+  summary: Terminal-based star map
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: astroterm
+  binname: astroterm-doc
+  visiblename: astroterm-doc
+  version: 1.2.0
+  origversion: 1.2.0-r2
+  status: newest
+  summary: Terminal-based star map (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: main
   srcname: astroterm
   binname: astroterm
   visiblename: astroterm
   version: 1.2.0
-  origversion: 1.2.0-r1
+  origversion: 1.2.0-r2
   status: newest
   summary: Terminal-based star map
   maintainers:
@@ -116,22 +95,11 @@
   binname: astroterm-doc
   visiblename: astroterm-doc
   version: 1.2.0
-  origversion: 1.2.0-r1
+  origversion: 1.2.0-r2
   status: newest
   summary: Terminal-based star map (documentation)
   maintainers:
     - miyopan@e.email
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: astroterm
-  binname: astroterm
-  visiblename: astroterm
-  version: 1.2.0
-  origversion: 1.2.0-1
-  status: newest
-  summary: A planetarium for your terminal
   licenses:
     - MIT
 - repo: altsisyphus
@@ -332,6 +300,20 @@
   origversion: null
   status: newest
   summary: Planetarium for your terminal
+- repo: homebrew
+  srcname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: Planetarium for your terminal
+- repo: homebrew
+  srcname: astroterm
+  visiblename: astroterm
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Planetarium for your terminal
 - repo: liguros_stable
   srcname: app-misc/astroterm
   visiblename: app-misc/astroterm
@@ -409,12 +391,67 @@
   summary: A planetarium for your terminal
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: astroterm
+  binname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: 1.2.0-1
+  status: newest
+  summary: A planetarium for your terminal
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: astroterm
+  binname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: 1.2.0-1
+  status: newest
+  summary: A planetarium for your terminal
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: astroterm
+  visiblename: astroterm
+  version: 1.0.7
+  origversion: null
+  status: outdated
+  summary: Celestial viewer for the terminal, written in C
+  maintainers:
+    - daltonluce42@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: astroterm
+  visiblename: astroterm
+  version: 1.0.9
+  origversion: null
+  status: outdated
+  summary: Celestial viewer for the terminal, written in C
+  maintainers:
+    - daltonluce42@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: astroterm
   visiblename: astroterm
   version: 1.0.10
   origversion: null
   status: outdated
+  summary: Celestial viewer for the terminal, written in C
+  maintainers:
+    - daltonluce42@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: null
+  status: newest
   summary: Celestial viewer for the terminal, written in C
   maintainers:
     - daltonluce42@gmail.com
@@ -440,21 +477,22 @@
     - astroterm-debugsource
   visiblename: astroterm
   version: 1.2.0
-  origversion: 1.2.0-2.1
+  origversion: 1.2.0-2.2
   status: newest
   summary: Terminal-based planetarium
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: astroterm
-  binname: astroterm
-  visiblename: astroterm
+- repo: vaur
+  srcname: astroterm-bin
+  binname: astroterm-bin
+  visiblename: astroterm-bin
   version: 1.2.0
   origversion: 1.2.0-1
   status: newest
   summary: A planetarium for your terminal
+  maintainers:
+    - alphalynx@aur
   licenses:
     - MIT
