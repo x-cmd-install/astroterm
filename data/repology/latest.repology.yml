@@ -1,3 +1,16 @@
+- repo: alpine_3_25
+  subrepo: main
+  srcname: astroterm
+  binname: astroterm-doc
+  visiblename: astroterm-doc
+  version: 1.2.0
+  origversion: 1.2.0-r2
+  status: newest
+  summary: Terminal-based star map (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: main
   srcname: astroterm
@@ -59,19 +72,6 @@
   origversion: 1.2.0-r2
   status: newest
   summary: Terminal-based star map
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: main
-  srcname: astroterm
-  binname: astroterm-doc
-  visiblename: astroterm-doc
-  version: 1.2.0
-  origversion: 1.2.0-r2
-  status: newest
-  summary: Terminal-based star map (documentation)
   maintainers:
     - miyopan@e.email
   licenses:
@@ -141,6 +141,14 @@
     - alphalynx@aur
   licenses:
     - MIT
+- repo: gnuguix
+  srcname: astroterm
+  binname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: Planetarium for your terminal
 - repo: fedora_40
   subrepo: updates
   srcname: astroterm
@@ -292,14 +300,6 @@
     - MIT
   categories:
     - app-misc
-- repo: gnuguix
-  srcname: astroterm
-  binname: astroterm
-  visiblename: astroterm
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: Planetarium for your terminal
 - repo: homebrew
   srcname: astroterm
   visiblename: astroterm
@@ -484,6 +484,15 @@
     - MIT
   categories:
     - Unspecified
+- repo: scoop
+  subrepo: main
+  binname: astroterm
+  visiblename: astroterm
+  version: 1.2.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: vaur
   srcname: astroterm-bin
   binname: astroterm-bin
