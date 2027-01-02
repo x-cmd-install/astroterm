@@ -37,22 +37,22 @@ Total: **10,082** lines of code across **54** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,737 · **Forks**: 75 · **Open issues**: 68 · **Contributors**: 13
+- **Stars**: 2,739 · **Forks**: 75 · **Open issues**: 69 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 44 · **Open PRs**: 10 · **Closed issues**: 34 · **Open issues**: 34 · **Commits**: 193
+- **Releases**: 13 · **Merged PRs**: 44 · **Open PRs**: 10 · **Closed issues**: 34 · **Open issues**: 35 · **Commits**: 193
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 7 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 0 | 0 | 8 | 1 | 1 | 0 |
-| 360d | 2026-01-06 | 3 | 5 | 10 | 4 | 15 | 10 |
-| last720d | 2025-01-11 | 10 | 21 | 10 | 22 | 26 | 47 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last180d | 2026-07-06 | 0 | 0 | 8 | 1 | 2 | 0 |
+| 360d | 2026-01-07 | 3 | 5 | 10 | 4 | 16 | 10 |
+| last720d | 2025-01-12 | 10 | 21 | 10 | 21 | 27 | 47 |
 
 ## Release assets
 
@@ -67,6 +67,19 @@ Total: **10,082** lines of code across **54** files in the top 5 languages.
 | [astroterm-win-x86_64.exe](https://github.com/da-luce/astroterm/releases/download/v1.2.0/astroterm-win-x86_64.exe) | 544.5 KiB | `other` |
 | [astroterm-win-x86_64.exe.sha256](https://github.com/da-luce/astroterm/releases/download/v1.2.0/astroterm-win-x86_64.exe.sha256) | 156 B | `other` |
 
+## Distribution status
+
+Reported by **41** distros on [repology.org](https://repology.org/project/astroterm). **24** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.2.0` | ✅ latest |
+| Homebrew | `1.2.0` | ✅ latest |
+| Fedora rawhide | `1.2.0` | ✅ latest |
+| Nix unstable | `1.2.0` | ✅ latest |
+| Alpine edge | `1.2.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.2.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for astroterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `astroterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +89,4 @@ Install metadata for astroterm lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:50Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:27:04Z._
